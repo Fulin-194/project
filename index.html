@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>土家之魂 · Tujia Heritage</title>
+
+   <link rel="preconnect" href="https://fonts.googleapis.cn">
+  <link href="https://fonts.googleapis.cn/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+ <script src="script.js" defer></script>
+<body>
+
+  <!-- ============================================================
+       HERO + NAVIGATION
+       ============================================================ -->
+  <header class="hero">
+    <nav class="navbar">
+      <a href="#" class="logo">
+        <span class="logo-cn">土家之魂</span>
+        <span class="logo-en">TUJIA HERITAGE</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">FOLKLORE</a></li>
+        <li><a href="#">FOOD</a></li>
+        <li><a href="#">TRAVEL</a></li>
+        <li><a href="#">ABOUT</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>
+        <span class="hero-line-gold">Xiangxi of Hunan</span>
+        <span class="hero-line-white">The Spirit of the Tujia Ethnic Group</span>
+      </h1>
+      <p>This is a website about the Tujia people of Hunan, featuring Tujia folklore, local cuisine and more. To help people gain deeper insight into this ancient ethnic group.</p>
+      <a href="#" class="btn-hero">EXPLORE HERITAGE</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       TUJIA HERITAGE INTRO
+       ============================================================ -->
+  <section class="section-intro">
+  <h2 class="intro-heading" id="typing-heading">TUJIA HERITAGE</h2>
+  <p class="intro-desc" id="typing-desc">
+    This is a website about the Tujia people of Hunan, featuring Tujia folklore, local cuisine and more. To help people gain deeper insight into this ancient ethnic group.
+  </p>
+  <a href="#" class="btn-intro">EXPLORE HERITAGE</a>
+</section>
+  <!-- ============================================================
+       THREE CARDS
+       ============================================================ -->
+  <section class="section-cards">
+     <div class="section-logo">
+    <span class="logo-cn">土家之魂</span>
+    <span class="logo-en">TUJIA HERITAGE</span>
+  </div>
+     <!-- 卡片 1 -->
+  <div class="card">
+    <img src="assets/1.webp" alt="FOLKLORE">
+    <div class="card-overlay"></div>
+    <div class="card-text">
+      <span class="card-label">FOLKLORE</span>
+      <span class="card-sub">Traditions of the Tujia </span>
+    </div>
+  </div>
+
+  <!-- 卡片 2 -->
+  <div class="card card-travel">
+    <img src="assets/2.webp" alt="TRAVEL">
+    <div class="card-overlay"></div>
+    <div class="card-text">
+      <span class="card-label">TRAVEL</span>
+      <span class="card-sub">Journey Through Xiangxi</span>
+    </div>
+    <div class="card-search">
+      <input type="text" placeholder="">
+      <span class="search-icon">&#128269;</span>
+    </div>
+  </div>
+
+  <!-- 卡片 3 -->
+  <div class="card">
+    <img src="assets/3.webp" alt="FOOD">
+    <div class="card-overlay"></div>
+    <div class="card-text">
+      <span class="card-label">FOOD</span>
+      <span class="card-sub">Tujia Local Delicacies</span>
+    </div>
+  </div>
+
+</section>
+
+  <!-- ============================================================
+       TRADITIONAL FOLK LIFE
+       ============================================================ -->
+  <section class="section-folklife">
+  <h2 class="folklife-heading">TRADITIONAL FOLK LIFE</h2>
+
+  <!-- 👇 轮播容器 -->
+  <div class="photo-stack">
+    <div class="photo-stack-back"></div>
+    <div class="slideshow" id="folklifeSlideshow">
+      <img class="slide active" src="assets/7.webp" alt="Traditional Folk Life 1">
+      <img class="slide" src="assets/8.webp" alt="Traditional Folk Life 2">
+      <img class="slide" src="assets/9.webp" alt="Traditional Folk Life 3">
+      <img class="slide" src="assets/10.webp" alt="Traditional Folk Life 4">
+    </div>
+
+    <!-- 左右切换箭头（可选，如果不想要可以删除） -->
+    <button class="slide-btn slide-prev" id="slidePrev">&#8249;</button>
+    <button class="slide-btn slide-next" id="slideNext">&#8250;</button>
+  </div>
+
+  <!-- 底部小圆点指示器 -->
+  <div class="slide-dots" id="slideDots"></div>
+
+  <div class="stack-arrow" id="scrollDown" role="button" aria-label="Scroll down">
+  &#8964;
+</div>
+</section>
+
+  <!-- /* ============================================================
+   THREE GREAT CULTURAL TREASURES
+   ============================================================ */ -->
+
+<section class="section-treasures">
+    <div class="treasures-left">
+      <div class="treasures-num-row">
+        <span class="treasures-num">3</span>
+        <h3 class="treasures-title">THREE<br>GREAT<br>CULTURAL<br>TREASURES</h3>
+      </div>
+      <a href="#" class="btn-journey">START JOURNEY</a>
+    </div>
+    <div class="treasures-gallery">
+      <figure class="treasure treasure-01">
+        <img src="assets/4.webp" alt="Xilankapu">
+        <figcaption>01) Xilankapu - Tujia Brocade</figcaption>
+      </figure>
+      <figure class="treasure treasure-02">
+        <img src="assets/21.jpg" alt="Diaojiaolou">
+        <figcaption>02) Diaojiaolou - Mountain-dwelling Architecture</figcaption>
+      </figure>
+      <figure class="treasure treasure-03">
+        <img src="assets/5.webp" alt="Baishou Dance">
+        <figcaption>03) Baishou Dance - Ancient Ritual Dance</figcaption>
+      </figure>
+    </div>
+  </section> 
+
+  <!-- ============================================================
+       01 XILANKAPU · TUJIA BROCADE
+       ============================================================ -->
+  <section class="feature feature-01">
+    <div class="feature-left-img">
+      <img src="assets/4.webp" alt="Xilankapu Brocade">
+    </div>
+    <div class="feature-right-text">
+      <h2 class="feature-title">XILANKAPU ·<br>TUJIA<br>BROCADE</h2>
+      <div class="feature-num">01</div>
+      <p class="feature-quote">"The Tujia History<br>Woven in Threads"</p>
+      <p class="feature-body">
+        Xilankapu is a representative handicraft of the Tujia people, meaning "flower-patterned bedcover". It absorbs the essence of ancient Tujia culture, and its patterns are mostly inspired by nature and daily life. Its weaving technique is mature, with bright colours blended with deep tones, and it is a national-level intangible cultural heritage.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       02 BAISHOU DANCE · ANCIENT RITUAL DANCE
+       ============================================================ -->
+  <section class="feature feature-02">
+    <div class="feature-left-text">
+      <h2 class="feature-title">BAISHOU DANCE · ANCIENT RITUAL DANCE</h2>
+      <div class="feature-num">02</div>
+      <p class="feature-quote">"A Life-affirming Carnival<br>in the Mountains"</p>
+      <p class="feature-body">
+        Baishou Dance is a collective dance of the Tujia people to honour ancestors and recount history. Its activities are mostly related to ancient sacrificial rituals. Bold and unconstrained, it brings the primitive beauty of the Tujia people to the world, showcasing the great cohesion and spiritual cohesion of the Tujia community.
+      </p>
+    </div>
+    <div class="feature-right-img">
+      <img src="assets/5.webp" alt="Baishou Dance">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       03 DIAOJIAOLOU · MOUNTAIN-DWELLING ARCHITECTURE
+       ============================================================ -->
+  <section class="feature feature-03">
+    <div class="feature-left-img">
+      <img src="assets/6.webp" alt="Diaojiaolou">
+      <span class="feature-img-caption">FENGHUANG VILLAGE<br><span class="caption-cn">HUNAN</span></span>
+    </div>
+    <div class="feature-right-text">
+      <h2 class="feature-title">DIAOJIAOLOU ·<br>MOUNTAIN-DWELLING<br>ARCHITECTURE</h2>
+      <div class="feature-num">03</div>
+      <p class="feature-quote">"The Tujia's Deep-Rooted<br>Wisdom of Survival"</p>
+      <p class="feature-body">
+        Traditional Tujia Diaojiaolou houses are built on steep mountain slopes to avoid dangers and wild animals. The wood structure is connected with tenons and mortises, without a single iron nail. It perfectly integrates the building with the rugged land and mountains, embodying the Tujia people's traditional architectural techniques and survival wisdom.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEASONAL FESTIVALS AND SPIRITUAL WORSHIP
+       ============================================================ -->
+  <section class="festivals-section">
+  
+  <!-- 顶部浅色标题区 -->
+  <div class="festivals-header">
+    <div class="festivals-logo">
+      <span class="festivals-logo-cn">土家之魂</span>
+      <span class="festivals-logo-divider">|</span>
+      <span class="festivals-logo-en">TUJIA HERITAGE</span>
+    </div>
+    <h2 class="festivals-heading">SEASONAL FESTIVALS AND<br>SPIRITUAL WORSHIP</h2>
+    <div class="festivals-underline"></div>
+  </div>
+
+  <!-- 底部深色图片内容区 -->
+  <div class="festivals-content">
+    <div class="festivals-inner">
+
+      <p class="festivals-intro">
+        THE TUJIA PEOPLE LIVE AMONG MOUNTAINS AND RIVERS, REVERING HEAVEN, EARTH AND DEITIES. EVERY FESTIVAL IN THE SEASONAL CALENDAR IS A SINCERE TRIBUTE AND GRATITUDE FOR THE GIFTS BESTOWED BY THE MOUNTAINS.
+      </p>
+
+      <div class="festivals-grid">
+        <div class="festival-item">
+          <h3>Tujia Sheba Festival</h3>
+          <p>
+            It is a grand comprehensive event featuring Baishou Dance, Tujia folk songs and Tima sacred chants. It serves as the most sacred ritual for the Tujia people to worship ancestors, celebrate and communicate.
+          </p>
+        </div>
+
+        <div class="festival-item">
+          <h3>The 8th Day of the 4th Lunar Month - Ox King Festival</h3>
+          <p>
+            Also known as the "Ox-Worshipping Festival". On this day, every family feeds their farm cattle special black glutinous rice and lets the ox rest, to express sincere gratitude and respect for this farming partner.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+  <!-- ============================================================
+       GATHERING AROUND THE FIRE
+       ============================================================ -->
+  <section class="section-gathering">
+    <div class="gathering-inner">
+      <img class="gathering-img-left" src="assets/13.webp" alt="Gathering">
+      <img class="gathering-img-right" src="assets/14.webp" alt="Shared meal">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SONGS OF THE VALLEY
+       ============================================================ -->
+  <section class="songs-section">
+  
+  <!-- 左上角 Logo -->
+  <div class="songs-logo">
+    <span class="songs-logo-cn">土家之魂</span>
+    <span class="songs-logo-divider">|</span>
+    <span class="songs-logo-en">TUJIA HERITAGE</span>
+  </div>
+
+  <div class="songs-container">
+    <div class="songs-grid">
+      
+      <!-- 左侧文字区 -->
+      <div class="songs-text">
+        <h2 class="songs-heading">SONGS<br>OF THE VALLEY</h2>
+        <h4 class="songs-subheading">Mountain Echoes in the Gorges</h4>
+        
+        <p>
+          The Tujia people are gifted in singing and dancing, and folk songs are everywhere. Whether it is the touching bride's Ku Jia Ge (Wedding-Crying Song),
+        </p>
+        <p>
+          or the passionate Hao Cao Luo Gu (Weeding Gong-Drum) that guides farm work, mountain songs serve as a simple medium for them to express life's joys and sorrows and place their faith.
+        </p>
+      </div>
+
+      <!-- 右侧图片区（带红色装饰块） -->
+      <div class="songs-image-wrapper">
+        <div class="songs-red-block"></div>
+        <img class="songs-image" src="assets/12.webp" alt="Songs of the Valley">
+      </div>
+
+    </div>
+
+    <!-- 底部两行说明文字 -->
+    <div class="songs-footer">
+      <div class="songs-bullet-item">
+        <span class="songs-dot"></span>
+        Ku Jia Ge (Wedding-Crying Song) | Ritual Music of Life
+      </div>
+      <div class="songs-bullet-item">
+        <span class="songs-dot"></span>
+        Ku Jia Ge (Wedding-Crying Song) | Ritual Music of Life
+      </div>
+    </div>
+  </div>
+
+</section>
+  <!-- ============================================================
+       FLAVORS FROM THE DEEP MOUNTAINS
+       ============================================================ -->
+  <section class="section-food">
+    <p class="food-label">04 &nbsp;——&nbsp; MOUNTAIN CUISINE</p>
+    <h2 class="food-heading">大山深处的风味馈赠</h2>
+    <div class="food-grid">
+      <div class="food-card">
+        <img src="assets/15.webp" alt="湘西土家腊肉">
+        <div class="food-card-body">
+          <span class="food-tag">土家美食</span>
+          <h4>湘西土家腊肉</h4>
+          <p>烟熏腊肉，色泽红亮，是土家人节庆待客的珍馐。</p>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="assets/16.webp" alt="手工糍粑">
+        <div class="food-card-body">
+          <span class="food-tag">土家美食</span>
+          <h4>手工糍粑</h4>
+          <p>糯米蒸熟捣制而成，可烤可煎，香甜软糯。</p>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="assets/17.webp" alt="糯米酸鱼">
+        <div class="food-card-body">
+          <span class="food-tag">土家美食</span>
+          <h4>糯米酸鱼</h4>
+          <p>鱼肉腌制后与糯米同蒸，酸香开胃，风味独特。</p>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="assets/18.webp" alt="合渣">
+        <div class="food-card-body">
+          <span class="food-tag">土家美食</span>
+          <h4>合渣</h4>
+          <p>黄豆磨浆连渣煮制，清淡养人，是土家日常菜肴。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <h3 class="footer-logo">土家之魂 <span class="footer-logo-en">TUJIA HERITAGE</span></h3>
+    <p class="footer-line">电话：+86 0743-1234567 &nbsp;|&nbsp; 邮箱：info@tujia.com</p>
+    <p class="footer-line">地址：湖南省湘西土家族苗族自治州</p>
+    <div class="footer-links">
+      <a href="#">隐私政策</a>
+      <a href="#">使用条款</a>
+      <a href="#">联系我们</a>
+    </div>
+    <p class="footer-copy">© 2024 土家之魂 · 保留所有权利</p>
+  </footer>
+
+</body>
+</html>
